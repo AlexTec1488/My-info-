@@ -38,6 +38,19 @@
     &quot;settings.editor.selected.configurable&quot;: &quot;ru.gigaide.plugin.marketplace.MarketplaceUrlSettingsConfigurable&quot;
   }
 }</component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <module name="my info" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="my info" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Задача по умолчанию">
       <changelist id="6b932193-6b6c-4bf8-8858-b6ad73f48a06" name="Список изменений" comment="" />
